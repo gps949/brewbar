@@ -1,0 +1,72 @@
+{
+  "name": "brewbar",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A localhost web GUI for managing macOS package managers — Homebrew plus npm, pip, cargo, go, gem, bun and pnpm. Real terminal, command preview, transactional operation queue, CVE scanning, on-demand disk-size & update scans, and an optional AI assistant.",
+  "keywords": [
+    "homebrew",
+    "brew",
+    "package-manager",
+    "gui",
+    "webui",
+    "macos",
+    "npm",
+    "pip",
+    "cargo",
+    "go",
+    "gem",
+    "pnpm",
+    "bun",
+    "cve",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "author": "gps949",
+  "homepage": "https://github.com/gps949/brewbar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gps949/brewbar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gps949/brewbar/issues"
+  },
+  "bin": {
+    "brewbar": "bin/brewbar.ts"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "web/dist",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "os": [
+    "darwin"
+  ],
+  "preferGlobal": true,
+  "workspaces": [
+    "shared",
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev:server": "bun run --watch server/src/index.ts --no-open",
+    "dev:web": "bun run scripts/dev-web.ts",
+    "build": "bun run scripts/build.ts",
+    "build:server": "bun build server/src/index.ts --target=bun --outfile=dist/server.js",
+    "build:dist": "bun run build && bun run build:server",
+    "start": "bun run server/src/index.ts",
+    "prod": "bun run scripts/build.ts && bun run server/src/index.ts",
+    "test": "bun test ./server && bun run scripts/test-web.ts",
+    "test:server": "bun test ./server",
+    "prepublishOnly": "bun run build:dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/bun": "latest"
+  }
+}

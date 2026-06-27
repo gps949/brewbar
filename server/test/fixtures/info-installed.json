@@ -1,0 +1,138 @@
+{
+  "formulae": [
+    {
+      "name": "fd",
+      "full_name": "fd",
+      "tap": "homebrew/core",
+      "desc": "Simple, fast and user-friendly alternative to find",
+      "license": "(Apache-2.0 OR MIT)",
+      "homepage": "https://github.com/sharkdp/fd",
+      "versions": { "stable": "10.2.0", "head": "HEAD", "bottle": true },
+      "revision": 0,
+      "keg_only": false,
+      "dependencies": [],
+      "build_dependencies": ["rust"],
+      "optional_dependencies": [],
+      "uses_from_macos": [],
+      "outdated": false,
+      "pinned": false,
+      "deprecated": false,
+      "disabled": false,
+      "caveats": null,
+      "service": null,
+      "installed": [
+        {
+          "version": "10.2.0",
+          "used_options": [],
+          "built_as_bottle": true,
+          "poured_from_bottle": true,
+          "time": 1777874000,
+          "runtime_dependencies": [],
+          "installed_on_request": true
+        }
+      ]
+    },
+    {
+      "name": "abseil",
+      "full_name": "abseil",
+      "tap": "homebrew/core",
+      "desc": "C++ Common Libraries",
+      "license": "Apache-2.0",
+      "homepage": "https://abseil.io",
+      "versions": { "stable": "20260107.1", "head": null, "bottle": true },
+      "revision": 0,
+      "keg_only": false,
+      "dependencies": [],
+      "build_dependencies": [],
+      "optional_dependencies": [],
+      "uses_from_macos": [],
+      "outdated": false,
+      "pinned": false,
+      "deprecated": false,
+      "disabled": false,
+      "caveats": null,
+      "service": null,
+      "installed": [
+        {
+          "version": "20260107.1",
+          "used_options": [],
+          "built_as_bottle": true,
+          "poured_from_bottle": true,
+          "time": 1777800000,
+          "runtime_dependencies": [],
+          "installed_on_request": false
+        }
+      ]
+    },
+    {
+      "name": "openssl@3",
+      "full_name": "openssl@3",
+      "tap": "homebrew/core",
+      "desc": "Cryptography and SSL/TLS Toolkit",
+      "license": "Apache-2.0",
+      "homepage": "https://openssl.org",
+      "versions": { "stable": "3.4.0", "head": null, "bottle": true },
+      "revision": 0,
+      "keg_only": true,
+      "dependencies": ["ca-certificates"],
+      "build_dependencies": [],
+      "optional_dependencies": [],
+      "uses_from_macos": [],
+      "outdated": true,
+      "pinned": false,
+      "deprecated": false,
+      "disabled": false,
+      "caveats": "A CA file has been bootstrapped using certificates from the system keychain.",
+      "service": null,
+      "installed": [
+        {
+          "version": "3.3.0",
+          "used_options": [],
+          "built_as_bottle": true,
+          "poured_from_bottle": true,
+          "time": 1770000000,
+          "runtime_dependencies": [{ "full_name": "ca-certificates", "version": "2025-01-01" }],
+          "installed_on_request": true
+        }
+      ]
+    }
+  ],
+  "casks": [
+    {
+      "token": "1password-cli",
+      "full_token": "1password-cli",
+      "tap": "homebrew/cask",
+      "name": ["1Password CLI"],
+      "desc": "Command-line interface for 1Password",
+      "homepage": "https://1password.com/downloads/command-line/",
+      "version": "2.34.1",
+      "installed": "2.34.1",
+      "installed_time": 1782551054,
+      "outdated": false,
+      "auto_updates": null,
+      "depends_on": {},
+      "artifacts": [],
+      "sha256": "abc123",
+      "deprecated": false,
+      "disabled": false
+    },
+    {
+      "token": "rectangle",
+      "full_token": "rectangle",
+      "tap": "homebrew/cask",
+      "name": ["Rectangle"],
+      "desc": "Move and resize windows using keyboard shortcuts or snap areas",
+      "homepage": "https://rectangleapp.com/",
+      "version": "0.90",
+      "installed": "0.89",
+      "installed_time": 1781000000,
+      "outdated": true,
+      "auto_updates": true,
+      "depends_on": {},
+      "artifacts": [],
+      "sha256": "def456",
+      "deprecated": false,
+      "disabled": false
+    }
+  ]
+}

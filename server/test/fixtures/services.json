@@ -1,0 +1,23 @@
+[
+  {
+    "name": "cloudflared",
+    "status": "none",
+    "user": null,
+    "file": "/opt/homebrew/opt/cloudflared/homebrew.mxcl.cloudflared.plist",
+    "exit_code": null
+  },
+  {
+    "name": "php",
+    "status": "started",
+    "user": "chenyanggao",
+    "file": "~/Library/LaunchAgents/homebrew.mxcl.php.plist",
+    "exit_code": null
+  },
+  {
+    "name": "redis",
+    "status": "error",
+    "user": "chenyanggao",
+    "file": "~/Library/LaunchAgents/homebrew.mxcl.redis.plist",
+    "exit_code": 256
+  }
+]

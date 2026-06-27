@@ -1,0 +1,25 @@
+{
+  "formulae": [
+    {
+      "name": "openssl@3",
+      "installed_versions": ["3.3.0"],
+      "current_version": "3.4.0",
+      "pinned": false,
+      "pinned_version": null
+    },
+    {
+      "name": "node",
+      "installed_versions": ["22.0.0"],
+      "current_version": "23.1.0",
+      "pinned": true,
+      "pinned_version": "22.0.0"
+    }
+  ],
+  "casks": [
+    {
+      "name": "rectangle",
+      "installed_versions": ["0.89"],
+      "current_version": "0.90"
+    }
+  ]
+}

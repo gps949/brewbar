@@ -1,0 +1,4 @@
+homebrew/cask
+homebrew/core
+henrygd/beszel
+manaflow-ai/cmux

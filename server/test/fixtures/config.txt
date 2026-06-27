@@ -1,0 +1,14 @@
+HOMEBREW_VERSION: 6.0.5
+ORIGIN: https://github.com/Homebrew/brew
+HEAD: fd9b97148a778b9b34fb743ef066af110ae7bff6
+Last commit: 10 hours ago
+Branch: stable
+Core tap JSON: 27 Jun 02:02 UTC
+HOMEBREW_PREFIX: /opt/homebrew
+HOMEBREW_CASK_OPTS: []
+HOMEBREW_MAKE_JOBS: 12
+CPU: dodeca-core 64-bit arm_brava
+macOS: 27.0-arm64
+CLT: 27.0.0.0.1781811268
+Xcode: N/A
+Rosetta 2: false

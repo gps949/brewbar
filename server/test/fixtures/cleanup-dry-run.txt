@@ -1,0 +1,4 @@
+Would remove: /Users/chenyanggao/Library/Logs/Homebrew/libngtcp2 (64B)
+Would remove: /Users/chenyanggao/Library/Logs/Homebrew/telnet (64B)
+Would remove: /Users/chenyanggao/Library/Caches/Homebrew/node--22.0.0.bottle.tar.gz (15.3MB)
+==> This operation would free approximately 5.6MB of disk space.
